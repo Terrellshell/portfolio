@@ -35,3 +35,27 @@ section
   background-color: white;
   border-radius: 8px;
 }
+
+.profile-image 
+{
+  display: block;
+  width: 100%;
+  max-width: 700px;
+  height: auto;
+  margin: 20px auto;
+  border-radius: 8px;
+}
+
+.project-image 
+{
+  display: block;
+  width: 100%;
+  height: auto;
+  margin: 15px 0;
+  border-radius: 6px;
+}
+
+#projects div 
+{
+  margin-bottom: 40px;
+}
